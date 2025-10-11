@@ -23,8 +23,28 @@ body{
 
     min-height: 100vh;
 }
+main{
+    width: 90%;
+    flex: 1;
+
+    margin:  auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+main h1{
+    font-size: 4rem;
+    margin: 2rem 0;
+}
+main .parrafo-home{
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    width: 80%;
+}
 .header{
-    background-color: #333;
+    background-color: #28477c;
 
     display: flex;
     justify-content: space-between;
@@ -67,10 +87,10 @@ body{
     padding: 1rem;
 }
 .footer {
-  background-color: #1d1a20;
+  background-color: #28477c;
 
   padding: 2rem;
-  color: #f7bb2b;
+  color: #e5e6e8;
 
   /* hago flexibles al p y la nav */
   display: flex;
@@ -90,26 +110,7 @@ a{
     text-decoration: none;
     color:aliceblue;
 }
-main{
-    width: 90%;
-    flex: 1;
 
-    margin: 2rem auto;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-main h1{
-    font-size: 4rem;
-    margin: 2rem 0;
-}
-main .parrafo-home{
-    font-size: 2rem;
-    text-align: center;
-    margin-bottom: 2rem;
-    width: 80%;
-}
 .productos-home{
   width: 100%;
 }
@@ -142,9 +143,10 @@ main .parrafo-home{
 .tarjeta-producto img{
     width: 100%;
     border-radius: 0.5rem;
+    height: 200px;
 }
 .tarjeta-producto h3{
-    font-size: 2.5rem;
+    font-size: 2.1rem;
 }
 .tarjeta-producto p{
     font-size: 2rem;
@@ -199,6 +201,16 @@ main .parrafo-home{
   font-weight: bold;
   border-radius: 0.5rem;
   cursor: pointer;
+}
+.btn{
+    background: #28477c;
+    color: #e5e6e8;
+    border: none;
+    padding: 1.6rem;
+    font-size: 1.6rem;
+    font-weight: bold;
+    
+    border-radius: 1rem;
 }
 @media (max-width: 768px) {
   .header {
